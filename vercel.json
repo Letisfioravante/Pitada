@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": null,
+  "buildCommand": "unzip -oq fotos.zip -d public",
   "installCommand": null,
   "outputDirectory": "public"
 }
