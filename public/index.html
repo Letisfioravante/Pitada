@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf6ee"><meta name="description" content="Receitas econômicas para fazer e compartilhar em casa.">
+<title>Pitada — Receitas de casa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT@9..144,500..700,35&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner">
+<a class="brand" href="#" aria-label="Pitada, início"><span class="logo" data-icon="pot"></span>pitada<span class="dot">.</span></a>
+<nav aria-label="Navegação principal"><button class="nav active" data-view="explore">Explorar</button><button class="nav" data-view="saved">Salvas</button></nav>
+</div></header>
+<main class="wrap">
+<section class="hero" id="hero">
+<div class="hero-copy">
+<span class="label"><span data-icon="spark"></span> COZINHA DO DIA A DIA</span>
+<h1>Cozinhar bem,<br><em>gastar menos.</em></h1>
+<p>Receitas de verdade pra fazer em casa, aproveitar o que você já tem e economizar a cada prato.</p>
+<button class="button primary" id="featured"><span data-icon="book"></span> Ver receita do dia</button>
+</div>
+<div class="hero-photo"><img src="assets/macarrao.jpg" alt="Prato de massa com molho e ervas"><span class="photo-label"><span class="photo-dot"></span> Receita do dia</span></div>
+</section>
+<section class="recipes" id="recipes" aria-labelledby="section-title">
+<div class="section-head"><div><h2 id="section-title">O que vamos cozinhar?</h2><p id="subtitle">Encontre receitas que cabem no bolso e na rotina.</p></div>
+<label class="search"><span data-icon="search"></span><input type="search" id="search" placeholder="Buscar nome ou ingrediente" aria-label="Buscar por nome ou ingrediente"></label></div>
+<div id="filters" class="filters" aria-label="Categorias"></div>
+<p id="result-count" class="result-count" role="status"></p>
+<div id="cards" class="cards"></div>
+<div class="more"><button type="button" class="button secondary" id="load-more" hidden>Mostrar mais receitas</button></div>
+</section>
+</main>
+<footer class="wrap"><span class="brand">pitada<span class="dot">.</span></span><small>Custos por porção são estimativas e variam conforme os preços da sua região.</small></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body></html>
